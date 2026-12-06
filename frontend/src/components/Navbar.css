@@ -1,0 +1,278 @@
+
+.stitch-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: rgba(23, 23, 23, 0.97);
+  border-bottom: 1px solid #3a2e23;
+  backdrop-filter: blur(14px);
+}
+
+.stitch-header-inner {
+  width: min(100% - 48px, 1280px);
+  height: 80px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.stitch-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  color: #f5f0e8;
+  text-decoration: none;
+}
+
+.stitch-brand-mark {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #c8893b;
+  border-radius: 3px;
+  background: #201e1b;
+  display: grid;
+  place-items: center;
+  color: #e1ad66;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 27px;
+  line-height: 1;
+}
+
+.stitch-brand-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.stitch-brand-copy strong {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.stitch-brand-copy small {
+  margin-top: 5px;
+  color: #e1ad66;
+  font-family: "Lato", sans-serif;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.stitch-desktop-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 27px;
+  flex: 1;
+}
+
+.stitch-desktop-nav a {
+  color: #f5f0e8;
+  font-family: "Lato", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.stitch-desktop-nav a:hover,
+.stitch-desktop-nav a.active {
+  color: #e1ad66;
+}
+
+.stitch-desktop-nav a.active {
+  border-bottom: 1px solid #c8893b;
+  padding-bottom: 5px;
+}
+
+.stitch-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex-shrink: 0;
+}
+
+.stitch-account-link {
+  color: #aaa198;
+  font-family: "Lato", sans-serif;
+  font-size: 13px;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.stitch-account-link:hover {
+  color: #e1ad66;
+}
+
+.stitch-cart-button {
+  width: 42px;
+  height: 42px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  border: 1px solid #3a2e23;
+  background: #201e1b;
+  color: #f5f0e8;
+  font-size: 20px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.stitch-cart-button:hover {
+  border-color: #c8893b;
+  color: #e1ad66;
+}
+
+.stitch-cart-count {
+  position: absolute;
+  right: -7px;
+  top: -7px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 20px;
+  background: #a94f24;
+  color: #f5f0e8;
+  font: 11px "Spline Sans Mono", monospace;
+  display: grid;
+  place-items: center;
+}
+
+.stitch-order-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 12px 20px;
+  background: #c8893b;
+  color: #171717;
+  font-family: "Lato", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.stitch-order-button:hover {
+  background: #e1ad66;
+}
+
+.stitch-mobile-actions,
+.stitch-mobile-nav {
+  display: none;
+}
+
+@media (max-width: 1050px) {
+  .stitch-header-inner {
+    gap: 15px;
+  }
+
+  .stitch-desktop-nav {
+    gap: 15px;
+  }
+
+  .stitch-desktop-nav a {
+    font-size: 10px;
+  }
+
+  .stitch-header-actions {
+    gap: 10px;
+  }
+
+  .stitch-account-link {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 760px) {
+  .stitch-header-inner {
+    width: calc(100% - 36px);
+    height: 72px;
+  }
+
+  .stitch-desktop-nav,
+  .stitch-header-actions {
+    display: none;
+  }
+
+  .stitch-mobile-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .stitch-mobile-toggle {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #3a2e23;
+    background: #201e1b;
+    color: #f5f0e8;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    cursor: pointer;
+  }
+
+  .stitch-mobile-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 12px 18px 20px;
+    border-top: 1px solid #3a2e23;
+    background: #201e1b;
+  }
+
+  .stitch-mobile-nav a {
+    padding: 11px 0;
+    color: #f5f0e8;
+    font-family: "Lato", sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  .stitch-mobile-nav a:hover {
+    color: #e1ad66;
+  }
+
+  .stitch-mobile-nav a.mobile-order-link {
+    margin-top: 9px;
+    padding: 13px 16px;
+    background: #c8893b;
+    color: #171717;
+    text-align: center;
+    font-weight: 700;
+  }
+}
+
+@media (max-width: 480px) {
+  .stitch-brand-mark {
+    width: 37px;
+    height: 37px;
+    font-size: 24px;
+  }
+
+  .stitch-brand-copy strong {
+    font-size: 20px;
+  }
+
+  .stitch-brand-copy small {
+    font-size: 8px;
+    letter-spacing: 1.4px;
+  }
+}

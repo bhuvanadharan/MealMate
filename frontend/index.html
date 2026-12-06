@@ -1,0 +1,141 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="MealMate Modern Indian Kitchen – Experience authentic Indian flavours, crafted with passion and served with love."
+    />
+
+    <title>MealMate | Modern Indian Kitchen</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Lato:wght@400;700&family=Spline+Sans+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+      rel="stylesheet"
+    />
+
+    <style>
+      .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        overflow: hidden;
+        vertical-align: middle;
+      }
+    </style>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "deep-charcoal": "#171717",
+              "dark-brown": "#201E1B",
+              "warm-gold": "#C8893B",
+              "light-gold": "#E1AD66",
+              "spice-orange": "#A94F24",
+              "warm-white": "#F5F0E8",
+              "muted-beige": "#AAA198",
+              primary: "#C8893B",
+              "on-primary": "#171717",
+              "primary-hover": "#E1AD66",
+              secondary: "#A94F24",
+              "on-secondary": "#F5F0E8",
+              surface: "#171717",
+              "surface-container-low": "#1C1B1B",
+              "surface-container": "#201E1B",
+              "surface-container-high": "#3A2E23",
+              "on-surface": "#F5F0E8",
+              "on-surface-variant": "#AAA198",
+              outline: "#847466",
+              "outline-variant": "#3A2E23",
+              "veg-indicator": "#4E8C5A",
+              "nonveg-indicator": "#C85A32",
+            },
+
+            borderRadius: {
+              none: "0px",
+              sm: "2px",
+              DEFAULT: "4px",
+              md: "6px",
+              lg: "8px",
+              full: "9999px",
+            },
+
+            spacing: {
+              "gutter-xs": "4px",
+              "gutter-sm": "8px",
+              "gutter-md": "16px",
+              "gutter-lg": "24px",
+              "gutter-xl": "32px",
+              "section-sm": "56px",
+              "section-lg": "96px",
+              "page-margin": "24px",
+            },
+
+            fontFamily: {
+              display: ['"Cormorant Garamond"', "sans-serif"],
+              headline: ['"Cormorant Garamond"', "sans-serif"],
+              title: ['"Cormorant Garamond"', "sans-serif"],
+              body: ['"Lato"', "sans-serif"],
+              label: ['"Lato"', "sans-serif"],
+              mono: ['"Spline Sans Mono"', "monospace"],
+            },
+
+            fontSize: {
+              "display-xl": ["64px", { lineHeight: "68px", fontWeight: "700" }],
+              "display-xl-mobile": ["32px", { lineHeight: "36px", fontWeight: "700" }],
+              "display-lg": ["52px", { lineHeight: "56px", fontWeight: "700" }],
+              "display-lg-mobile": ["32px", { lineHeight: "36px", fontWeight: "700" }],
+              "headline-lg": ["42px", { lineHeight: "48px", fontWeight: "600" }],
+              "headline-lg-mobile": ["28px", { lineHeight: "34px", fontWeight: "600" }],
+              "headline-md": ["34px", { lineHeight: "40px", fontWeight: "600" }],
+              "headline-md-mobile": ["24px", { lineHeight: "30px", fontWeight: "600" }],
+              "headline-sm": ["24px", { lineHeight: "30px", fontWeight: "600" }],
+              "title-lg": ["22px", { lineHeight: "28px", fontWeight: "600" }],
+              "title-md": ["18px", { lineHeight: "24px", fontWeight: "700" }],
+              "body-lg": ["17px", { lineHeight: "28px" }],
+              "body-md": ["15px", { lineHeight: "24px" }],
+              "body-sm": ["13px", { lineHeight: "20px" }],
+              "label-lg": ["13px", { lineHeight: "16px", letterSpacing: "1.5px", fontWeight: "700" }],
+              "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "1.8px", fontWeight: "700" }],
+              "mono-md": ["15px", { lineHeight: "20px", fontWeight: "500" }],
+            },
+
+            transitionDuration: {
+              "state-change": "200ms",
+              "image-hover": "450ms",
+              "surface-enter": "300ms",
+            },
+
+            transitionTimingFunction: {
+              "state-change": "ease-out",
+              "image-hover": "cubic-bezier(0.2, 0, 0, 1)",
+              "surface-enter": "cubic-bezier(0.2, 0, 0, 1)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="bg-surface text-on-surface font-body antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
